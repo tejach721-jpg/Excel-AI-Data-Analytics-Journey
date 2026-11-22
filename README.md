@@ -608,3 +608,80 @@ Sales Performance Dataset containing:
 Building practical Excel skills for Data Analyst, Junior Data Analyst and MIS Executive roles.
 
 **Progress: Day 9 / 30 – Advanced Excel + AI Learning Journey.**
+--------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 10 – Advanced Excel Lookup Functions
+
+## 🎯 Objective
+Practise Excel lookup functions to retrieve employee information and solve real-world business problems.
+
+## 📚 Topics Covered
+- VLOOKUP
+- HLOOKUP
+- XLOOKUP
+- INDEX Function
+- MATCH Function
+- INDEX + MATCH
+- MAX + LOOKUP
+- Dynamic Employee Reports
+
+## 📊 Practice Dataset
+
+Employee dataset containing:
+
+- Employee ID
+- Employee Name
+- Department
+- Region
+- Salary
+
+## 🧮 Formulas Practised
+
+**1. VLOOKUP – Find Employee Salary**
+```excel
+=VLOOKUP("E105",A2:E9,5,FALSE)
+```
+
+**2. HLOOKUP – Horizontal Lookup**
+```excel
+=HLOOKUP("Feb",A1:E3,2,FALSE)
+```
+
+**3. XLOOKUP – Retrieve Employee Name**
+```excel
+=XLOOKUP("E105",A2:A9,B2:B9,"Not Found")
+```
+
+**4. INDEX + MATCH – Find Employee Salary**
+```excel
+=INDEX(E2:E9,MATCH("E105",A2:A9,0))
+```
+
+**5. MAX + INDEX + MATCH – Find Highest-Paid Employee**
+```excel
+=INDEX(B2:B9,MATCH(MAX(E2:E9),E2:E9,0))
+```
+
+## 💼 Business Questions Practised
+
+1. Find an employee's salary using Employee ID.
+2. Retrieve employee name, department, region and salary dynamically.
+3. Identify the employee receiving the highest salary.
+4. Find the highest salary using MAX.
+5. Retrieve an employee's details using lookup functions.
+
+## 💡 Key Learnings
+
+- Understood how lookup functions retrieve information from datasets.
+- Learned the difference between vertical and horizontal lookup.
+- Practised combining INDEX and MATCH.
+- Learned how to create dynamic employee reports.
+- Understood how MAX can be combined with lookup functions.
+- Learned that LOOKUP requires sorted data for reliable approximate matching.
+
+## 🚀 My Progress
+
+Day 10 completed in my 30-day Advanced Excel + AI learning journey.
+
+**Next Goal:** Continue improving Excel formula logic and solve more business-related problems.
+
+#AdvancedExcel #Excel #DataAnalytics #DataAnalyst #ExcelPractice
