@@ -685,3 +685,38 @@ Day 10 completed in my 30-day Advanced Excel + AI learning journey.
 **Next Goal:** Continue improving Excel formula logic and solve more business-related problems.
 
 #AdvancedExcel #Excel #DataAnalytics #DataAnalyst #ExcelPractice
+---------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 11 – Excel Text Functions
+
+## Topics Learned
+- LEFT()
+- RIGHT()
+- MID()
+- LEN()
+- TRIM()
+
+## Objective
+Learn how to extract, count and clean text data using Excel text functions.
+
+## Practical Tasks
+- Extract employee ID prefixes.
+- Extract city codes from employee IDs.
+- Extract employee numbers.
+- Extract department codes.
+- Clean employee names using TRIM.
+- Count text characters using LEN.
+- Identify data-quality issues in employee records.
+
+## AI Practice
+Used ChatGPT to understand formula logic, explore data-cleaning scenarios and practice Excel problem-solving.
+
+## Key Learning
+Text functions are useful for data extraction, data cleaning, validation and preparation before analysis.
+
+## Tools
+- Microsoft Excel
+- ChatGPT
+
+## Progress
+Day 11 of my 30-day Advanced Excel + AI learning journey.
+
