@@ -719,4 +719,89 @@ Text functions are useful for data extraction, data cleaning, validation and pre
 
 ## Progress
 Day 11 of my 30-day Advanced Excel + AI learning journey.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 12 – Excel Date Functions & Data Analysis 📊
+
+## 🎯 Today's Learning Objectives
+
+Today, I practiced Excel date functions and learned how to use them in real-world HR and MIS reporting scenarios.
+
+## 📚 Topics Covered
+
+- `TODAY()` – Returns the current date.
+- `DAY()` – Extracts the day from a date.
+- `MONTH()` – Extracts the month.
+- `YEAR()` – Extracts the year.
+- `DATEDIF()` – Calculates the difference between two dates.
+- `EOMONTH()` – Finds the last day of a month.
+- `WORKDAY()` – Calculates working-day deadlines.
+- `NETWORKDAYS()` – Counts working days between two dates.
+
+## 🧮 Practical Excel Formulas
+
+**1. Extract Joining Year**
+```excel
+=YEAR(D2)
+```
+
+**2. Calculate Employee Experience**
+```excel
+=DATEDIF(D2,E2,"Y")
+```
+
+**3. Calculate Experience in Months**
+```excel
+=DATEDIF(D2,E2,"M")
+```
+
+**4. Find Month-End Date**
+```excel
+=EOMONTH(D2,0)
+```
+
+**5. Calculate Working Days**
+```excel
+=NETWORKDAYS(D2,E2)
+```
+
+**6. Calculate a 10-Working-Day Deadline**
+```excel
+=WORKDAY(D2,10)
+```
+
+## 🔍 Additional Learning – MAX + XLOOKUP
+
+I also practiced combining multiple Excel functions to identify the employee with the highest experience.
+
+```excel
+=XLOOKUP(MAX(Table1[experience years]),Table1[experience years],Table1[Employee_Name],0,0)
+```
+
+This formula:
+- Finds the maximum experience.
+- Searches for that value in the experience column.
+- Returns the corresponding employee name.
+
+## 💼 Business Applications
+
+- Employee experience and tenure analysis.
+- HR joining-date reports.
+- Monthly payroll and financial closing.
+- Working-day and project deadline calculations.
+- Identifying employees with the highest performance metrics.
+
+## 🤖 AI Practice
+
+Used ChatGPT as an Excel learning assistant to understand formulas, explore business scenarios and troubleshoot formula errors.
+
+## 🚀 Key Learning Outcome
+
+I learned how Excel date functions can simplify HR reporting and how combining `MAX()` with `XLOOKUP()` helps answer business questions more efficiently.
+
+---
+
+**Learning Journey:** Day 12/30  
+**Track:** Advanced Excel + AI for Data Analyst / Junior Data Analyst / MIS Executive roles.
+
+#Excel #DataAnalytics #ExcelFunctions #MISExecutive #XLOOKUP #LearningJourney
 
