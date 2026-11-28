@@ -804,4 +804,40 @@ I learned how Excel date functions can simplify HR reporting and how combining `
 **Track:** Advanced Excel + AI for Data Analyst / Junior Data Analyst / MIS Executive roles.
 
 #Excel #DataAnalytics #ExcelFunctions #MISExecutive #XLOOKUP #LearningJourney
+------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 13 – Advanced Excel Statistical Functions
 
+## Topics Learned
+- AVERAGE
+- MEDIAN
+- MODE.SNGL
+- MAX
+- MIN
+- COUNT
+- COUNTA
+- RANK.EQ
+- MAX + XLOOKUP combinations
+
+## Practice Dataset
+Employee performance dataset containing:
+- Employee ID
+- Employee Name
+- Department
+- City
+- Experience
+- Monthly Sales
+
+## Business Analysis
+- Calculated average employee sales.
+- Identified median sales to understand typical performance.
+- Found maximum and minimum sales.
+- Identified the most frequently occurring sales value.
+- Counted employees and numerical sales records.
+- Ranked employees by monthly sales.
+- Used MAX with XLOOKUP to identify top performers.
+
+## Key Learning
+Today I learned how statistical functions help analyze business data, understand employee performance and make better decisions. I also understood why median can sometimes be more useful than average when the data contains extreme values.
+
+## Tools Used
+Microsoft Excel and ChatGPT for learning and formula practice.
