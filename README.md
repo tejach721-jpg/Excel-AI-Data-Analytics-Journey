@@ -841,3 +841,55 @@ Today I learned how statistical functions help analyze business data, understand
 
 ## Tools Used
 Microsoft Excel and ChatGPT for learning and formula practice.
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 14 – Excel Dynamic Array Functions
+
+## 📌 Today's Learning
+
+Today I learned how to use Excel Dynamic Array Functions to extract, sort and organize business data automatically.
+
+### Functions Practiced
+
+1. **FILTER()** – Extract records based on specific conditions.
+2. **SORT()** – Sort data in ascending or descending order.
+3. **SORTBY()** – Sort data based on another column or range.
+4. **UNIQUE()** – Extract unique values without duplicates.
+
+### Practical Tasks
+
+- Extracted all IT department employees.
+- Filtered employees earning above ₹30,000.
+- Identified the employee with the highest experience.
+- Created a unique department list.
+- Sorted employees based on salary from highest to lowest.
+- Practiced multiple conditions using AND logic in FILTER.
+
+### Mini Project: Dynamic Employee Report
+
+Created a separate report section using dynamic formulas to automatically display employee information.
+
+### Key Learnings
+
+- Understanding dynamic array formulas.
+- Combining multiple conditions using AND logic.
+- Automating data extraction.
+- Creating organized Excel reports.
+- Improving report presentation using symbols, colours and rounded dashboard-style sections.
+
+### Functions Used
+
+```excel
+=FILTER(EmployeeData,EmployeeData[Department]="IT")
+
+=FILTER(EmployeeData,EmployeeData[Salary]>30000)
+
+=UNIQUE(EmployeeData[Department])
+
+=SORT(EmployeeData,5,-1)
+```
+
+### My Progress
+
+Completed Day 14 of my 30-Day Advanced Excel learning journey.
+
+**Next Goal:** Day 15 – PivotTables and Data Analysis.
