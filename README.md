@@ -893,3 +893,50 @@ Created a separate report section using dynamic formulas to automatically displa
 Completed Day 14 of my 30-Day Advanced Excel learning journey.
 
 **Next Goal:** Day 15 – PivotTables and Data Analysis.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 15 – Excel PivotTables (Part 1)
+
+## 📌 Overview
+Today I learned how to use PivotTables in Microsoft Excel to summarize and analyze sales data. I practiced turning raw data into meaningful business reports.
+
+## 📚 Topics Covered
+- Creating PivotTables from Excel Tables
+- Department-wise sales analysis
+- Region-wise revenue analysis
+- Employee-wise sales analysis
+- Counting orders by department
+- Status-wise sales analysis
+- Formatting PivotTables professionally
+
+## 📊 Reports Created
+1. Department-wise revenue report
+2. Region-wise revenue report
+3. Employee-wise sales report
+4. Department-wise order count
+5. Status-wise sales report
+
+## 💡 What I Learned
+- How PivotTables summarize large datasets quickly.
+- How to organize fields using Rows and Values.
+- How to change Sum into Count using Value Field Settings.
+- How to use PivotTables to answer business questions.
+- How to turn raw data into useful business insights.
+
+## 🧠 Business Questions Practiced
+- Which department generates the highest revenue?
+- Which region performs the best?
+- Which employee generates the highest sales?
+- How many orders are completed or pending?
+- What business decisions can be made from sales data?
+
+## 🛠️ Tools Used
+- Microsoft Excel
+- PivotTables
+- ChatGPT for AI-assisted learning and business analysis
+
+## 🚀 Learning Progress
+Day 15 of my 30-Day Advanced Excel + AI learning journey.
+
+Today I started working with PivotTables, one of the most useful Excel tools for business reporting and data analysis.
+
