@@ -939,4 +939,36 @@ Today I learned how to use PivotTables in Microsoft Excel to summarize and analy
 Day 15 of my 30-Day Advanced Excel + AI learning journey.
 
 Today I started working with PivotTables, one of the most useful Excel tools for business reporting and data analysis.
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 16 – Advanced Excel: PivotCharts & Slicers
+
+Today I learned how to create interactive sales reports using Excel PivotCharts and Slicers.
+
+### Topics Covered
+- Created PivotTables for regional sales performance.
+- Created PivotCharts using Column, Doughnut and Bar charts.
+- Learned how to insert and use Slicers.
+- Connected one Slicer to multiple PivotTables using Report Connections.
+- Practiced interactive sales report creation.
+- Explored AI-assisted Excel reporting.
+
+### Practical Work
+Created three reports:
+1. Region-wise Revenue Analysis
+2. Product-wise Revenue Analysis
+3. Salesperson Performance Analysis
+
+### Tools Used
+- Microsoft Excel
+- PivotTables
+- PivotCharts
+- Slicers
+- ChatGPT (AI Practice)
+
+### Key Learning
+Learned how PivotCharts and Slicers help transform ordinary Excel reports into interactive business reports.
+
+**Day 16/30 – Advanced Excel + AI Learning Journey**
+
+#Excel #DataAnalytics #PivotCharts #ExcelDashboard #LearningJourney
 
