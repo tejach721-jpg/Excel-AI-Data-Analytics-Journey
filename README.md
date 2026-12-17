@@ -971,4 +971,80 @@ Learned how PivotCharts and Slicers help transform ordinary Excel reports into i
 **Day 16/30 – Advanced Excel + AI Learning Journey**
 
 #Excel #DataAnalytics #PivotCharts #ExcelDashboard #LearningJourney
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+# Day 17 – Advanced Excel: PivotTables, Filters, Grouping & Slicers
+
+## About This Project
+
+This project is part of my 30-Day Advanced Excel + AI Learning Challenge.
+
+On Day 17, I practised using PivotTables to analyse business sales data and create interactive reports.
+
+## Topics Covered
+
+- Creating PivotTables.
+- Filtering and sorting data.
+- Grouping dates by months and years.
+- Using Slicers for interactive filtering.
+- Analysing sales by region and department.
+
+## Dataset Description
+
+The dataset contains 12 sales transactions with the following fields:
+
+- Order ID
+- Order Date
+- Employee
+- Department
+- Region
+- Product
+- Quantity
+- Unit Price
+- Revenue
+
+## Excel Formula Used
+
+**Revenue Calculation**
+
+```excel
+=[@Quantity]*[@Unit_Price]
+```
+
+## Business Analysis – Key Findings
+
+Based on the practice dataset:
+
+| Analysis | Result |
+|---|---:|
+| Highest revenue region | West |
+| West region revenue | ₹151,500 |
+| Highest revenue department | Sales |
+| Sales department revenue | ₹252,600 |
+| Highest revenue employee | Rahul |
+| Rahul's revenue | ₹225,000 |
+| Highest revenue product | Laptop |
+| Laptop revenue | ₹225,000 |
+| November revenue | ₹323,100 |
+| December revenue | ₹60,000 |
+
+## Tools Used
+
+- Microsoft Excel
+- PivotTables
+- Excel Slicers
+- Microsoft ChatGPT for AI-assisted learning
+
+## What I Learned
+
+I learned how PivotTables can transform raw business data into meaningful summaries.
+
+I also understood how Slicers make reports easier to explore and how date grouping helps identify monthly business trends.
+
+## Next Step
+
+Day 18 – Advanced Excel Charts and Dashboard Design.
+
+---
+
+**Learning in public | 30 Days of Advanced Excel + AI**
 
